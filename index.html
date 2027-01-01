@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Maame Serwaa Waakye Joint-Group4</title>
+		<style>
+		body{
+		font-family: Arial;
+		font-size :16px; 
+		background-color : #f4f9ef;
+		}
+		
+		h2{color: darkred;}
+		.container{
+		max-width :900px;
+		margin:20px auto; 
+		padding :20px; border:3px solid #548235; border-radius :12px; background-color:white;}
+		
+		nav{ background-color: #548235; padding :10px; margin: 10px 0; border-radius : 6px;}
+		
+		nav a{ color: white; margin-right:16px; font-weight: bold; text-decoration:none; }
+		
+		.card{ border :2px solid #548235; border-radius :10px; 
+		padding :16px; margin-bottom : 20px; background-color :#fafdf7;}
+		
+		.two-col{ display:flex; gap:20px; align-items:center; flex-wrap :wrap;}
+		
+		.two-col img { width:300px; max-width:100%; border:4px solid #548235; border-radius:10px; }
+		
+		.specials{ background-image: url("specials_bg.jpg"); background-repeat: no-repeat; 
+			 background-position: center; background-size: cover;}
+		table, th, td {
+			border-collapse: collapse; 
+			border: 1px solid #333; padding:8px;
+			(th : background-color: #548235; color:white;)}
+		button {
+		
+		background-color:#548235; color: white; padding: 10px 18px; border:none; border-radius:6px;
+		}
+			
+		.story-text{ background-color: #548235; color:white; padding:16px; border-radius: 10px}
+		</style>
+		
+		
+	</head>
+	<body>
+	<div class= "container">
+		<header><h1 style=" text-align: center; color: darkgreen;">Maame Serwaa Waakye Joint</h1></header>
+		<nav>
+		
+		<a href="#ourstory">Our Story</a> 
+		<a href="#menu">Our Menu </a>
+		<a href="#order"> Place Your Order</a>
+		</nav>
+		
+		<section class="card">
+		
+		<h2 id= "ourstory"  >Our Story</h2>
+		<div class="two-col" >
+		<img class="two-col"src="waakye_food.jpg">
+		<div class="story-text">
+		<p style=" background-color: lightyellow; color: black;">Maame Serwaa Waakye Joint is at Adum in Kumasi. We open at 6:00 am every 
+													day except Sunday</p>
+		<p >Our customers love our <strong>hot waakye</strong> with <i>shito</i>, fresh gari and fried egg.
+						Come and taste the best food in Adum.</p>
+	 </div>
+		</div>
+
+		</section>
+
+		
+		
+		<section class ="card">
+		<div class="specials">
+		
+		
+		<h2 >Our Specials </h2>
+		<ul>
+			<li>Waakye</li>
+			<li>Jollof rice</li>
+			<li>Banku with tilapia</li>
+			<li>Kenkey with fried fish</li>
+		</ul>
+	
+		<h2>How to Order</h2>
+		<ol>
+		
+			<li>Choose Dish</li>
+			<li>Fill the order Form</li>
+			<li>Pay with MoMo</li>
+			<li>Collect or receive your food</li>
+		</ol>
+		</div>
+		</section>
+		
+		<section class="card">
+		<h2 id="menu">Our Menu</h2>
+		<table border="5px">
+			<tr style= " background-color:  #548235; color:white;" >
+				<th >No.</th>
+				<th>Dish</th>
+				<th>Price(GHC)</th>
+				<th>Portion</th>
+				
+			</tr>
+			<tr>
+				<td>1</td>
+				<td>Waakye with fried egg and gari</td>
+				<td>25.00</td>
+				<td>Plate</td>
+			</tr>
+			<tr>
+				<td>2</td>
+				<td>Jollof rice with chicken</td>
+				<td>40.00</td>
+				<td>Plate</td>
+			</tr>
+			<tr>
+				<td>3</td>
+				<td> Banku with tilapia</td>
+				<td>45.00</td>
+				<td>Plate</td>
+			</tr>	
+			<tr>
+				<td>4</td>
+				<td>Sobolo</td>
+				<td>8.00</td>
+				<td>Cup</td>
+			</tr>	
+		</table><br><br>
+		</section>
+		<section class="card">
+		
+		<h2 id="watch"> Watch our Advert</h3>
+	
+		<video controls autoplay width="480px">
+				<source src ="advert_video.mp4">
+		</video>
+		</section>
+	
+	<section class="card">
+	<h2 id="order">Place Your Order</h3>
+	<form>
+	<label for="name" type="text">Name</label>
+	<input type="text" id="name"> <br>
+	
+	<label for="name" type="text"> Phone Number</label> 
+	<input type="text" id=" Phone Number"><br>
+	
+	<label type="text"> Email</label> 
+	<input type="text" id=" Email"><br>
+	
+	<label for="drop-down" type="text"> Dish</label>
+		<select >
+		<option>Waakye</option>
+		<option>Jollof rice</option>
+		<option>Banku with tilapia</option>
+		<option>Kenkey with Fried Fish</option>
+		</select><br>
+	<input type="radio"> Delivery</input> 
+	<input type="radio"> Pick-up</input> <br>
+	<label type="text"> Special Intrusctions</label><br>
+	<input style =" height:30px; width:300px;"><br><br>
+	<button>Send</button>
+	</section>
+	</form>
+	
+	<footer>
+		
+		<p>© 2026 Maame Serwaa Waakye Joint, Adum, Kumasi • Tel: 024 000 0000<br>
+		<a href="https://www.visitghana.com"> Visit Ghana</a></p>
+	
+	</footer>
+	</div>
+	</body>
+<ol>Group 18 Members
+<li>Mensah Elisha</li>
+<li>Dzoboku Elliot Elorm</li></ol>
+
+	
+</html>
